@@ -1,0 +1,15 @@
+{
+  "name": "cms-core-api",
+  "version": "1.0.0",
+  "description": "API de Gestión de Contenido y Orquestación Editorial (cms-core-api) + Consola de Administración Web para el Portafolio y Dev Blog de Diego Cortés Hernandez",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.ts",
+    "dev": "node --watch src/index.ts",
+    "seed": "node src/db/seed-cli.ts",
+    "test": "node --test tests/cms-api.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}

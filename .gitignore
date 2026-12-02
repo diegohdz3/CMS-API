@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Runtime SQLite database & WAL files (auto-created & seeded on startup)
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Generated static snapshots & uploaded media
+snapshots/
+public/uploads/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
